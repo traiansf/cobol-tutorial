@@ -16,6 +16,8 @@ lesson4/tables
 lesson4/sales
 lesson5/files
 lesson5/report
+lesson6/master
+lesson6/catalog
 recap/savings
 
 # cobc -g / -C intermediates (left in the cwd by debug & C-gen builds)
@@ -39,6 +41,7 @@ lesson2/invoice.cob
 lesson3/fizzbuzz.cob
 lesson4/sales.cob
 lesson5/report.cob
+lesson6/catalog.cob
 recap/savings.cob
 
 # ─────────────────────────────────────────────────────────────────
@@ -46,6 +49,9 @@ recap/savings.cob
 # ─────────────────────────────────────────────────────────────────
 lesson5/employees.dat
 lesson5/report.txt
+
+# Indexed-file stores (BDB ISAM), created by lesson 6 programs
+lesson6/*.idx*
 
 # ─────────────────────────────────────────────────────────────────
 # Editor / OS noise  (.vscode/ is kept on purpose — it carries the

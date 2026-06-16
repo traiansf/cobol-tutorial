@@ -28,6 +28,7 @@ acceptance test.
 | [recap](recap/README.md) | Integrative review of lessons 1–3 | — | `savings.cob` |
 | [4](lesson4/README.md) | Tables (`OCCURS`), group items as memory layout, `REDEFINES`, 1-based subscripting | `tables.cob` | `sales.cob` |
 | [5](lesson5/README.md) | Sequential file I/O: `SELECT`/`FD`, `OPEN`/`READ`/`WRITE`/`CLOSE`, `FILE STATUS` | `files.cob` | `report.cob` |
+| [6](lesson6/README.md) | Indexed files: `ORGANIZATION INDEXED`, `RECORD KEY`, `READ`/`REWRITE`/`DELETE`/`READ NEXT`, `INVALID KEY` | `master.cob` | `catalog.cob` |
 
 ## Toolchain
 
