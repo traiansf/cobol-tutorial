@@ -1,0 +1,33 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "cobc: check & build current file",
+            "type": "shell",
+            "command": "cobc",
+            "args": [
+                "-x",
+                "-Wall",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": {
+                "owner": "cobol",
+                "fileLocation": ["autoDetect", "${fileDirname}"],
+                "pattern": {
+                    "regexp": "^(.+\\.[Cc][Oo][Bb]):(\\d+):\\s+(error|warning|note):\\s+(.+)$",
+                    "file": 1,
+                    "line": 2,
+                    "severity": 3,
+                    "message": 4
+                }
+            }
+        }
+    ]
+}

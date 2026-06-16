@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────────────────────────────
+# Compiled binaries
+#
+# GnuCOBOL's `cobc -x foo.cob` produces an extensionless executable
+# `foo` right next to the source. There is no clean glob for "a file
+# with no extension," so the binaries are listed per lesson. When you
+# add a new lesson, add its binaries here.
+# ─────────────────────────────────────────────────────────────────
+lesson1/hello
+lesson1/greet
+lesson2/pictures
+lesson2/invoice
+lesson3/flow
+lesson3/fizzbuzz
+lesson4/tables
+lesson4/sales
+lesson5/files
+lesson5/report
+recap/savings
+
+# cobc -g / -C intermediates (left in the cwd by debug & C-gen builds)
+*.c
+*.c.h
+*.c.l.h
+*.i
+*.lst
+
+# ─────────────────────────────────────────────────────────────────
+# Exercise solutions — write these yourself!
+#
+# The annotated demo per lesson (hello, pictures, flow, tables,
+# files) stays tracked. The exercises are intentionally left out so
+# anyone working through the tutorial solves them from scratch; each
+# lesson's README states the spec and the acceptance test. (git does
+# not delete your local copies — they just stay untracked.)
+# ─────────────────────────────────────────────────────────────────
+lesson1/greet.cob
+lesson2/invoice.cob
+lesson3/fizzbuzz.cob
+lesson4/sales.cob
+lesson5/report.cob
+recap/savings.cob
+
+# ─────────────────────────────────────────────────────────────────
+# Generated data / report output
+# ─────────────────────────────────────────────────────────────────
+lesson5/employees.dat
+lesson5/report.txt
+
+# ─────────────────────────────────────────────────────────────────
+# Editor / OS noise  (.vscode/ is kept on purpose — it carries the
+# build task and the Area A/B column rulers.)
+# ─────────────────────────────────────────────────────────────────
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,9 @@
+{
+    "[COBOL]": {
+        "editor.rulers": [
+            { "column": 7, "color": "#88888855" },
+            { "column": 11, "color": "#88888855" },
+            { "column": 72, "color": "#ff555588" }
+        ]
+    }
+}
