@@ -29,6 +29,8 @@ acceptance test.
 | [4](lesson4/README.md) | Tables (`OCCURS`), group items as memory layout, `REDEFINES`, 1-based subscripting | `tables.cob` | `sales.cob` |
 | [5](lesson5/README.md) | Sequential file I/O: `SELECT`/`FD`, `OPEN`/`READ`/`WRITE`/`CLOSE`, `FILE STATUS` | `files.cob` | `report.cob` |
 | [6](lesson6/README.md) | Indexed files: `ORGANIZATION INDEXED`, `RECORD KEY`, `READ`/`REWRITE`/`DELETE`/`READ NEXT`, `INVALID KEY` | `master.cob` | `catalog.cob` |
+| [7](lesson7/README.md) | Indexed files pt. 2: `START` range scans, `ALTERNATE RECORD KEY`, the key of reference | `altkey.cob` | `directory.cob` |
+| [recap 4–7](lesson7.5-recap/README.md) | Integrative review of lessons 4–7 | — | `ledger.cob` |
 
 ## Toolchain
 

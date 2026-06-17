@@ -18,7 +18,10 @@ lesson5/files
 lesson5/report
 lesson6/master
 lesson6/catalog
+lesson7/altkey
+lesson7/directory
 lesson3.5-recap/savings
+lesson7.5-recap/ledger
 
 # cobc -g / -C intermediates (left in the cwd by debug & C-gen builds)
 *.c
@@ -42,7 +45,9 @@ lesson3/fizzbuzz.cob
 lesson4/sales.cob
 lesson5/report.cob
 lesson6/catalog.cob
+lesson7/directory.cob
 lesson3.5-recap/savings.cob
+lesson7.5-recap/ledger.cob
 
 # ─────────────────────────────────────────────────────────────────
 # Generated data / report output
@@ -50,8 +55,10 @@ lesson3.5-recap/savings.cob
 lesson5/employees.dat
 lesson5/report.txt
 
-# Indexed-file stores (BDB ISAM), created by lesson 6 programs
+# Indexed-file stores (BDB ISAM), created by lessons 6-7 and the L4-7 recap
 lesson6/*.idx*
+lesson7/*.idx*
+lesson7.5-recap/*.idx*
 
 # ─────────────────────────────────────────────────────────────────
 # Editor / OS noise  (.vscode/ is kept on purpose — it carries the
