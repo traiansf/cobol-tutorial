@@ -38,8 +38,9 @@ bugs, missed requirements, and good design choices.
   Keep all code in Area B (col 12+); division/section/paragraph/01/88 names
   start in Area A (col 8). **`make install` overwrites `default.conf` — reapply
   `areacheck: yes` and `format: cobol85` after any GnuCOBOL rebuild.**
-- One directory per lesson (`lessonN/`, plus `recap/`). Each has an annotated
-  demo (tracked) and an exercise solution (git-ignored).
+- One directory per lesson (`lessonN/`, plus recap dirs named
+  `lessonN.5-recap/` that sort in place after the lessons they review). Each has
+  an annotated demo (tracked) and an exercise solution (git-ignored).
 - Build with `cobc -x file.cob`; `-debug` enables runtime subscript-bounds
   checks; `-g` leaves `.c`/`.i` intermediates (kept for a future gdb lesson).
 - Each lesson's README carries the spec + acceptance test so the git-ignored

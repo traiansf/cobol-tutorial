@@ -25,7 +25,7 @@ acceptance test.
 | [1](lesson1/README.md) | Program anatomy, the four divisions, fixed-format columns, `DISPLAY`/`ACCEPT` | `hello.cob` | `greet.cob` |
 | [2](lesson2/README.md) | The `PICTURE` system, implied decimals, edited fields, arithmetic, `ON SIZE ERROR`, the `NUMVAL` input idiom | `pictures.cob` | `invoice.cob` |
 | [3](lesson3/README.md) | Paragraphs, `PERFORM` (call + all loop forms), `EVALUATE TRUE`, 88-level condition names, the period trap | `flow.cob` | `fizzbuzz.cob` |
-| [recap](recap/README.md) | Integrative review of lessons 1–3 | — | `savings.cob` |
+| [recap 1–3](lesson3.5-recap/README.md) | Integrative review of lessons 1–3 | — | `savings.cob` |
 | [4](lesson4/README.md) | Tables (`OCCURS`), group items as memory layout, `REDEFINES`, 1-based subscripting | `tables.cob` | `sales.cob` |
 | [5](lesson5/README.md) | Sequential file I/O: `SELECT`/`FD`, `OPEN`/`READ`/`WRITE`/`CLOSE`, `FILE STATUS` | `files.cob` | `report.cob` |
 | [6](lesson6/README.md) | Indexed files: `ORGANIZATION INDEXED`, `RECORD KEY`, `READ`/`REWRITE`/`DELETE`/`READ NEXT`, `INVALID KEY` | `master.cob` | `catalog.cob` |

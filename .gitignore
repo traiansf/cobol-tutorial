@@ -18,7 +18,7 @@ lesson5/files
 lesson5/report
 lesson6/master
 lesson6/catalog
-recap/savings
+lesson3.5-recap/savings
 
 # cobc -g / -C intermediates (left in the cwd by debug & C-gen builds)
 *.c
@@ -42,7 +42,7 @@ lesson3/fizzbuzz.cob
 lesson4/sales.cob
 lesson5/report.cob
 lesson6/catalog.cob
-recap/savings.cob
+lesson3.5-recap/savings.cob
 
 # ─────────────────────────────────────────────────────────────────
 # Generated data / report output
